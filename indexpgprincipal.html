@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe City</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-100 flex flex-col min-h-screen">
+
+    <nav class="bg-blue-900 shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+            <h1 class="text-2xl md:text-3xl font-bold text-white">
+                Safe <span class="text-blue-400">City</span>
+            </h1>
+            
+            <div class="hidden md:flex gap-8 text-white font-semibold">
+                <a href="#" class="hover:text-blue-300 transition-colors">Inicio</a>
+                <a href="componetes/indexreportar.html" class="hover:text-blue-300 transition-colors">Reportar</a>
+                <a href="componetes/indexrutas.html" class="hover:text-blue-300 transition-colors">Rutas</a>
+                <a href="componetes/indexperfil.html" class="hover:text-blue-300 transition-colors">Perfil</a>
+                <a href="componetes/indexguia.html" class="hover:text-blue-300 transition-colors">Guía</a>
+                <a href="#" class="hover:text-blue-300 transition-colors">Noticias</a>
+            </div>
+
+            <button class="md:hidden text-white focus:outline-none" id="menu-btn">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen overflow-hidden flex items-center">
+        <img
+            src="componetes/img/fondo.jpg"
+            alt="Fondo"
+            class="absolute inset-0 w-full h-full object-cover">
+
+        <div class="absolute inset-0 bg-blue-900/55"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto w-full px-6 py-20 md:py-0">
+            <div class="text-white max-w-xl md:ml-16">
+
+                <img
+                    src="componetes/img/logo.png"
+                    alt="Safe City"
+                    class="w-30 md:w-60 mb-19">
+
+                <span class="inline-block bg-blue-500 px-5 py-2 rounded-full text-xs md:text-sm font-semibold shadow-lg mb-6">
+                     Seguridad Inteligente
+                </span>
+
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight">
+                    Juntos hacemos una
+                    <span class="text-blue-300 block sm:inline">
+                        ciudad más segura
+                    </span>
+                </h1>
+
+                <p class="mt-6 text-lg md:text-xl leading-relaxed md:leading-9 text-gray-200">
+                    Reporta accidentes, consulta rutas seguras, recibe alertas en tiempo real y ayuda a proteger a toda la comunidad.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 mt-10">
+                    <button class="bg-blue-600 hover:bg-blue-700 px-8 py-4 rounded-xl font-semibold shadow-lg transition text-center">
+                         Reportar accidente
+                    </button>
+                    <button class="border-2 border-white px-8 py-4 rounded-xl hover:bg-white hover:text-blue-900 transition text-center">
+                         Ver mapa
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="-mt-16 relative z-20 px-4">
+        <div class="max-w-6xl mx-auto bg-white rounded-2xl shadow-xl grid grid-cols-2 md:grid-cols-4 gap-6 p-6 md:p-8">
+            <div class="text-center border-r border-gray-100 last:border-none">
+                <h2 class="text-3xl md:text-4xl font-bold text-red-700">1245</h2>
+                <p class="text-sm md:text-base text-red-500 font-medium">Accidentes</p>
+            </div>
+            <div class="text-center md:border-r border-gray-100 last:border-none">
+                <h2 class="text-3xl md:text-4xl font-bold text-yellow-500">320</h2>
+                <p class="text-sm md:text-base text-yellow-500 font-medium">Zonas de riesgo</p>
+            </div>
+            <div class="text-center border-r border-gray-100 last:border-none">
+                <h2 class="text-3xl md:text-4xl font-bold text-green-500">98%</h2>
+                <p class="text-sm md:text-base text-green-500 font-medium">Verificados</p>
+            </div>
+            <div class="text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-500">12K+</h2>
+                <p class="text-sm md:text-base text-blue-500 font-medium">Usuarios</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto py-16 md:py-20 px-6 flex-grow">
+        <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-8 md:mb-10">
+            Accidentes recientes
+        </h2>
+        
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <img src="componetes/img/accidente1.webp" class="h-52 md:h-56 w-full object-cover" alt="Accidente">
+                    <div class="p-6">
+                        <h3 class="text-xl md:text-2xl font-bold text-blue-900">Choque múltiple</h3>
+                        <p class="text-gray-600 mt-2 text-sm md:text-base">Accidente reportado en la carretera principal.</p>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <button class="w-full sm:w-auto bg-blue-700 text-white px-6 py-3 rounded-lg hover:bg-blue-800 transition-colors">
+                        Ver detalles
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <img src="componetes/img/derrumbe-carretera-los-chorros-9.jpg" class="h-52 md:h-56 w-full object-cover" alt="Accidente">
+                    <div class="p-6">
+                        <h3 class="text-xl md:text-2xl font-bold text-blue-900">Carretera bloqueada</h3>
+                        <p class="text-gray-600 mt-2 text-sm md:text-base">Derrumbe provocado por las lluvias.</p>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <button class="w-full sm:w-auto bg-blue-700 text-white px-6 py-3 rounded-lg hover:bg-blue-800 transition-colors">
+                        Ver detalles
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <img src="componetes/img/Colisión urbana.jpg" class="h-52 md:h-56 w-full object-cover" alt="Accidente">
+                    <div class="p-6">
+                        <h3 class="text-xl md:text-2xl font-bold text-blue-900">Colisión urbana</h3>
+                        <p class="text-gray-600 mt-2 text-sm md:text-base">Accidente entre dos vehículos.</p>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <button class="w-full sm:w-auto bg-blue-700 text-white px-6 py-3 rounded-lg hover:bg-blue-800 transition-colors">
+                        Ver detalles
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-blue-900 text-white text-center py-6 md:py-8 px-4 text-sm md:text-base">
+        © 2026 Safe City - Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>

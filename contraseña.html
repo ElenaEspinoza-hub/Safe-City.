@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar contraseña</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-blue-100 via-white to-blue-200 flex items-center justify-center overflow-hidden relative">
+
+    <!-- Decoración -->
+    <div class="absolute -top-32 -left-32 w-80 h-80 bg-blue-300 rounded-full blur-3xl opacity-40"></div>
+    <div class="absolute -bottom-32 -right-32 w-96 h-96 bg-blue-500 rounded-full blur-3xl opacity-30"></div>
+
+    <!-- Tarjeta -->
+    <div class="relative w-[1100px] h-[650px] bg-white rounded-[40px] shadow-2xl overflow-hidden flex">
+
+        <!-- Decoración izquierda -->
+        <div class="absolute left-0 bottom-0 w-80 h-80 bg-gradient-to-tr from-blue-900 via-blue-700 to-blue-300 rounded-tr-[180px]"></div>
+
+        <!-- Decoración derecha -->
+        <div class="absolute right-0 top-0 w-80 h-80 bg-gradient-to-bl from-blue-900 via-blue-700 to-blue-300 rounded-bl-[180px]"></div>
+
+        <!-- Formulario -->
+        <div class="w-full md:w-1/2 ml-auto flex items-center justify-center p-10 relative z-10">
+
+            <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl p-8">
+
+                <div class="flex flex-col items-center mb-8">
+
+                    <img src="componetes/img/logo.png"
+                        alt="Safe City"
+                        class="w-36 h-36 object-contain">
+
+                    <h1 class="text-3xl font-bold text-blue-900 mt-4">
+                        Recuperar contraseña
+                    </h1>
+
+                    <p class="text-gray-500 text-center">
+                        Sigue los pasos para recuperar tu cuenta.
+                    </p>
+
+                </div>
+
+                <!-- PASO 1 -->
+                <div id="paso1">
+
+                    <label class="font-semibold text-gray-700">
+                        Correo electrónico
+                    </label>
+
+                    <input
+                        type="email"
+                        id="correo"
+                        placeholder="correo@gmail.com"
+                        class="w-full mt-2 px-5 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600">
+
+                    <button
+                        onclick="enviarCodigo()"
+                        class="w-full mt-5 py-3 rounded-xl bg-gradient-to-r from-blue-700 to-blue-500 text-white font-semibold hover:from-blue-800 hover:to-blue-600">
+                        Enviar código
+                    </button>
+
+                </div>
+
+                <!-- PASO 2 -->
+                <div id="paso2" class="hidden mt-6">
+
+                    <label class="font-semibold text-gray-700">
+                        Código de verificación
+                    </label>
+
+                    <input
+                        type="text"
+                        id="codigoUsuario"
+                        placeholder="Código"
+                        class="w-full mt-2 px-5 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600">
+
+                    <button
+                        onclick="verificarCodigo()"
+                        class="w-full mt-5 py-3 rounded-xl bg-gradient-to-r from-blue-700 to-blue-500 text-white font-semibold hover:from-blue-800 hover:to-blue-600">
+                        Verificar código
+                    </button>
+
+                </div>
+
+                <!-- PASO 3 -->
+                <div id="paso3" class="hidden mt-6">
+
+                    <label class="font-semibold text-gray-700">
+                        Nueva contraseña
+                    </label>
+
+                    <input
+                        type="password"
+                        id="passwordNueva"
+                        placeholder="Nueva contraseña"
+                        class="w-full mt-2 px-5 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600">
+
+                    <button
+                        onclick="cambiarPassword()"
+                        class="w-full mt-5 py-3 rounded-xl bg-gradient-to-r from-blue-700 to-blue-500 text-white font-semibold hover:from-blue-800 hover:to-blue-600">
+                        Cambiar contraseña
+                    </button>
+
+                </div>
+
+                <p id="mensaje" class="text-center text-red-500 mt-6"></p>
+
+                <p class="text-center mt-6">
+                    <a href="login.html" class="text-blue-700 font-semibold hover:underline">
+                        Volver al inicio de sesión
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/js.js"></script>
+
+</body>
+</html>
